@@ -1,9 +1,9 @@
 # Bài làm DevOps – ShopLite
 
-Họ tên:
-Mã sinh viên:
-Lớp:
-Repository:
+Họ tên:Lê Duy Minh
+Mã sinh viên: B24DTCN368
+Lớp:CNTT1
+Repository: https://github.com/ldm20032006/HN-KS24-CNTT1_DevOps_DanhGiaNangLuc
 
 ## Pha 1 (không dùng AI) – tự đánh dấu phần đã push trước mốc 1
 
