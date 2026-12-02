@@ -7,8 +7,8 @@ Repository: https://github.com/ldm20032006/HN-KS24-CNTT1_DevOps_DanhGiaNangLuc
 
 ## Pha 1 (không dùng AI) – tự đánh dấu phần đã push trước mốc 1
 
-- [X ] 4.1.1 Git  - [ ] 4.1.2 Nginx  - [ ] 4.1.3 PostgreSQL
-- [X ] 4.2.1 Dockerfile  - [ ] 4.2.2 docker-compose  - [ ] 4.2.3 CI
+- [X ] 4.1.1 Git  - [X ] 4.1.2 Nginx  - [X ] 4.1.3 PostgreSQL
+- [X ] 4.2.1 Dockerfile  - [X ] 4.2.2 docker-compose  - [X ] 4.2.3 CI
 
 ## Pha 2 (được dùng AI)
 
