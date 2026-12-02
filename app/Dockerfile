@@ -9,5 +9,7 @@ WORKDIR /app
 RUN addgroup -S shoplite && adduser -S shoplite -G shoplite
 COPY --from=build --chown=shoplite:shoplite /src/build/libs/*.jar /app/shoplite.jar
 USER shoplite
+ARG APP_VERSION=dev
+ENV APP_VERSION=${APP_VERSION}
 EXPOSE 8080
 ENTRYPOINT ["java", "-jar", "/app/shoplite.jar"]
